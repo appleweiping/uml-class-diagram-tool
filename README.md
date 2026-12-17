@@ -2,7 +2,7 @@
 
 A JavaFX desktop editor for drawing UML class diagrams: add classes, connect them, get warnings
 for broken naming or inheritance, undo mistakes, save the diagram and export it as an image. It
-was a group project (six students) for the TU/e course 2IRR00.
+was a group project (six students) for an undergraduate Software Engineering course.
 
 ![The editor with examples/library.unc open](docs/editor.png)
 
